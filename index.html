@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título otimizado para SEO, conforme combinado -->
+    <title>Automação de Conteúdo SEO | Publicação de Artigos em Massa com Sitemap Automático</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117; /* GitHub Dark Theme Background */
+            color: #c9d1d9; /* Light gray text */
+            scroll-behavior: smooth;
+        }
+        .container {
+            max-width: 1200px;
+        }
+        .cta-gradient {
+            background: linear-gradient(90deg, #6c47ff, #387cff);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .cta-gradient:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(56, 124, 255, 0.4);
+        }
+        .flow-step {
+            min-height: 200px;
+        }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.6);
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        /* Custom Icons for Demo */
+        .icon-box {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background-color: rgba(56, 124, 255, 0.1);
+            color: #387cff;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Floating WhatsApp CTA (Mantido para Suporte e Dúvidas) -->
+    <a href="https://wa.me/5511999999999?text=Olá!%20Tenho%20interesse%20no%20seu%20Fluxo%20de%20Automação%20para%20Conteúdo%20SEO%20e%20gostaria%20de%20tirar%20uma%20dúvida%20rápida." target="_blank" class="whatsapp-float p-4 bg-green-500 rounded-full hover:bg-green-600 transition duration-300">
+        <!-- Mock WhatsApp Icon (using inline SVG for simplicity) -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-whatsapp"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M16 14s-1.5 1-4 1-4-1-4-1"/><path d="M8 10h.01"/><path d="M16 10h.01"/></svg>
+    </a>
+
+    <!-- Header -->
+    <header class="p-4 border-b border-gray-800">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="text-2xl font-extrabold text-[#387cff]">
+                Flow SEO <span class="text-gray-400">/ Automação</span>
+            </div>
+            <a href="#oferta" class="hidden sm:inline-block px-4 py-2 text-sm font-semibold text-white rounded-lg border border-[#6c47ff] hover:bg-[#6c47ff] transition duration-300">
+                Ver Oferta
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-16 md:py-24 text-center bg-[#0d1117]">
+        <div class="container mx-auto px-6">
+            <span class="text-sm font-bold uppercase tracking-widest text-[#6c47ff]">SEO | Automação | GitHub</span>
+            <h1 class="mt-4 text-4xl sm:text-6xl md:text-7xl font-extrabold leading-tight text-white">
+                Crie Artigos Ilimitados e <span class="text-[#387cff] block md:inline">Atualize o Sitemap Automaticamente.</span>
+            </h1>
+            <p class="mt-6 text-xl text-gray-400 max-w-3xl mx-auto">
+                Transforme variáveis de uma simples planilha Excel em conteúdo SEO de alta qualidade, pronto para indexação no Google, sem tocar em código.
+            </p>
+            
+            <!-- Video Placeholder (You can replace this with your actual embed code) -->
+            <div class="mt-10 w-full max-w-4xl mx-auto h-64 sm:h-96 bg-gray-900 border-2 border-[#6c47ff] rounded-xl shadow-2xl flex items-center justify-center">
+                <p class="text-white text-lg opacity-80">
+                    [Placeholder para Vídeo Demo Rodando o Fluxo]
+                </p>
+            </div>
+
+            <!-- CTA PRINCIPAL 1: Leva para a seção de oferta -->
+            <a href="#oferta" class="mt-10 inline-block px-12 py-4 text-xl font-bold text-white rounded-lg cta-gradient">
+                Quero Acessar o Setup e o Manual!
+            </a>
+        </div>
+    </section>
+
+    <!-- Problem/Solution Section -->
+    <section class="py-16 md:py-20 bg-[#0a0d13]">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-white mb-12">O Gargalo da Produção de Conteúdo Acabou.</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-6 bg-[#161b22] rounded-xl shadow-lg border border-gray-800">
+                    <div class="icon-box">❌</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Publicação Lenta</h3>
+                    <p class="text-gray-400">Horas gastas copiando, colando e revisando HTML ou Markdown manualmente a cada novo artigo.</p>
+                </div>
+                <div class="p-6 bg-[#161b22] rounded-xl shadow-lg border border-gray-800">
+                    <div class="icon-box">⚠️</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Sitemap Desatualizado</h3>
+                    <p class="text-gray-400">O Google não encontra seu novo conteúdo, atrasando a indexação e desperdiçando autoridade.</p>
+                </div>
+                <div class="p-6 bg-[#161b22] rounded-xl shadow-lg border border-gray-800">
+                    <div class="icon-box">📉</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Inconsistência</h3>
+                    <p class="text-gray-400">Erros de formatação, metadados faltando e falha na padronização da estrutura SEO.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section (The Flow) -->
+    <section class="py-16 md:py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-white mb-16">O Fluxo Exclusivo em 4 Passos</h2>
+            
+            <div class="relative flex flex-col items-center">
+                <!-- Connectors (visible on desktop) -->
+                <div class="absolute hidden md:flex top-1/4 w-full justify-between px-10 pointer-events-none">
+                    <div class="w-1/4 h-1 bg-[#387cff] opacity-50 relative top-1/2 -mt-0.5"></div>
+                    <div class="w-1/4 h-1 bg-[#387cff] opacity-50 relative top-1/2 -mt-0.5"></div>
+                    <div class="w-1/4 h-1 bg-[#387cff] opacity-50 relative top-1/2 -mt-0.5"></div>
+                </div>
+
+                <div class="grid md:grid-cols-4 gap-12 text-center z-10">
+                    
+                    <!-- Step 1 -->
+                    <div class="flow-step bg-[#161b22] p-6 rounded-xl border border-[#387cff]">
+                        <div class="icon-box mx-auto">1️⃣</div>
+                        <h3 class="text-xl font-semibold text-white mb-2">Planilha Simples</h3>
+                        <p class="text-gray-400">Você preenche apenas as variáveis (Produto, Categoria, Keywords) no Excel.</p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="flow-step bg-[#161b22] p-6 rounded-xl border border-[#387cff]">
+                        <div class="icon-box mx-auto">2️⃣</div>
+                        <h3 class="text-xl font-semibold text-white mb-2">Geração do Artigo</h3>
+                        <p class="text-gray-400">O sistema consome os dados e gera o artigo completo (HTML/Markdown) com SEO estruturado.</p>
+                    </div>
+                    
+                    <!-- Step 3 -->
+                    <div class="flow-step bg-[#161b22] p-6 rounded-xl border border-[#387cff]">
+                        <div class="icon-box mx-auto">3️⃣</div>
+                        <h3 class="text-xl font-semibold text-white mb-2">Commit no GitHub</h3>
+                        <p class="text-gray-400">O arquivo final é automaticamente enviado ao seu repositório no GitHub Pages.</p>
+                    </div>
+                    
+                    <!-- Step 4 -->
+                    <div class="flow-step bg-[#161b22] p-6 rounded-xl border border-[#387cff]">
+                        <div class="icon-box mx-auto">4️⃣</div>
+                        <h3 class="text-xl font-semibold text-white mb-2">Sitemap Instantâneo</h3>
+                        <p class="text-gray-400">O sitemap.xml é atualizado em tempo real, informando o Google imediatamente.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits/Value Proposition -->
+    <section class="py-16 md:py-20 bg-[#0a0d13]">
+        <div class="container mx-auto px-6">
+            <div class="md:flex items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-white mb-6">Resultados Reais: O Que Você Ganha com o Fluxo</h2>
+                    <p class="text-gray-400 mb-8">Este não é apenas um script, é uma estratégia de crescimento. Seu tempo volta a focar no que realmente importa: a estratégia, e não a logística.</p>
+                    
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <span class="text-green-500 text-2xl mr-3 font-extrabold">🚀</span>
+                            <div>
+                                <h4 class="font-semibold text-white">Escalabilidade Ilimitada</h4>
+                                <p class="text-gray-400 text-sm">Publique 10, 50 ou 100 artigos por dia. A automação não cansa.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 text-2xl mr-3 font-extrabold">✅</span>
+                            <div>
+                                <h4 class="font-semibold text-white">Consistência SEO Perfeita</h4>
+                                <p class="text-gray-400 text-sm">Todos os artigos seguem o mesmo padrão de metadados, estrutura e Schema.org.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 text-2xl mr-3 font-extrabold">⏱️</span>
+                            <div>
+                                <h4 class="font-semibold text-white">Indexação Rápida</h4>
+                                <p class="text-gray-400 text-sm">Notificação instantânea ao Google via Sitemap, reduzindo o tempo de "não indexado".</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="md:w-1/2 mt-10 md:mt-0">
+                    <!-- Mockup Screenshot Placeholder -->
+                    <div class="p-8 bg-[#161b22] rounded-xl shadow-2xl border border-gray-800">
+                        <p class="text-gray-300 text-center">Gráfico: 90% de redução de tempo na publicação de conteúdo.</p>
+                        <p class="text-xs text-gray-500 mt-2 text-center">Simulação do Painel de Controle e Variáveis</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Section: Para Quem é Este Fluxo? -->
+    <section id="para-quem" class="py-16 md:py-20 bg-[#0d1117]">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Para Quem é Este Fluxo?</h2>
+            <p class="text-xl text-gray-400 max-w-3xl mx-auto mb-12">
+                Essa solução foi desenhada para quem busca escala, velocidade e custo-benefício, independente do seu conhecimento técnico.
+            </p>
+
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Persona 1: Empreendedores Digitais -->
+                <div class="p-6 bg-[#161b22] rounded-xl shadow-lg border border-gray-800">
+                    <div class="icon-box mx-auto">💡</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Empreendedores Digitais</h3>
+                    <p class="text-gray-400 text-sm">Construa nichos de autoridade com milhares de artigos segmentados sem contratar uma equipe de redatores.</p>
+                </div>
+                <!-- Persona 2: Agências de Marketing -->
+                <div class="p-6 bg-[#161b22] rounded-xl shadow-lg border border-gray-800">
+                    <div class="icon-box mx-auto">⚙️</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Agências de Marketing/SEO</h3>
+                    <p class="text-gray-400 text-sm">Escale a produção de conteúdo de cauda longa (long tail) para todos os seus clientes, com qualidade e padronização total.</p>
+                </div>
+                <!-- Persona 3: Web Designers/Desenvolvedores -->
+                <div class="p-6 bg-[#161b22] rounded-xl shadow-lg border border-gray-800">
+                    <div class="icon-box mx-auto">💻</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Desenvolvedores/Web Designers</h3>
+                    <p class="text-gray-400 text-sm">Ofereça aos seus clientes sites ultra-rápidos baseados em JAMstack com conteúdo dinâmico e sitemap atualizado.</p>
+                </div>
+                <!-- Persona 4: Criadores de Conteúdo -->
+                <div class="p-6 bg-[#161b22] rounded-xl shadow-lg border border-gray-800">
+                    <div class="icon-box mx-auto">✍️</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Criadores de Conteúdo/Blogueiros</h3>
+                    <p class="text-gray-400 text-sm">Cansados do WordPress e das publicações manuais? Automatize 90% do seu trabalho de postagem e manutenção.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Section: O Poder da I.A. no Coração do Fluxo -->
+    <section class="py-16 md:py-20 bg-[#0a0d13]">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-white mb-10">O Poder da I.A. no Coração do Fluxo</h2>
+            
+            <div class="md:flex items-center gap-12 text-left">
+                <div class="md:w-1/2 p-6 bg-[#161b22] rounded-xl border border-[#6c47ff]">
+                    <h3 class="text-2xl font-semibold text-white mb-4">Prompts Prontos e Testados (Zero Setup)</h3>
+                    <p class="text-gray-400 mb-4">
+                        Você não precisa ser um expert em Engenharia de Prompts. O fluxo já inclui a lógica de I.A. pré-configurada, desenhada para:
+                    </p>
+                    <ul class="list-disc list-inside space-y-2 text-gray-400 ml-4">
+                        <li>Geração de títulos e metadescrições otimizados.</li>
+                        <li>Produção de conteúdo em formato H2/H3 (estrutura de blog).</li>
+                        <li>Inclusão automática da palavra-chave de cauda longa (long tail) no corpo do texto.</li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 mt-8 md:mt-0 p-6 bg-[#161b22] rounded-xl border border-[#6c47ff]">
+                    <h3 class="text-2xl font-semibold text-white mb-4">Ganho de Tempo Incomparável</h3>
+                    <p class="text-gray-400">
+                        O maior valor é o tempo que você ganha. Enquanto um redator levaria horas, o fluxo gera e publica conteúdo de massa em minutos.
+                    </p>
+                    <div class="flex items-center mt-6 space-x-4">
+                        <div class="text-4xl text-[#387cff]">⚡</div>
+                        <div>
+                            <p class="text-white font-bold text-lg">De Horas para Minutos:</p>
+                            <p class="text-gray-400 text-sm">Foque em sua estratégia, não na execução repetitiva.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Custo Benefício -->
+    <section id="custo-beneficio" class="py-16 md:py-20 bg-[#0d1117]">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">O Custo Zero de Operação: Hospedagem Inteligente</h2>
+            <p class="text-xl text-gray-400 max-w-3xl mx-auto mb-8">
+                Esqueça mensalidades caras de VPS ou hospedagens compartilhadas. O segredo deste fluxo é a infraestrutura moderna e gratuita que elimina custos recorrentes.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-6 bg-[#161b22] rounded-xl shadow-lg border border-gray-800">
+                    <div class="icon-box mx-auto">💰</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Hospedagem GRÁTIS</h3>
+                    <p class="text-gray-400">Usamos GitHub Pages e/ou Netlify. Você não paga NADA por hospedagem, tráfego ou armazenamento.</p>
+                </div>
+                <div class="p-6 bg-[#161b22] rounded-xl shadow-lg border border-gray-800">
+                    <div class="icon-box mx-auto">💸</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Seu Único Gasto Fixo</h3>
+                    <p class="text-gray-400">A manutenção da sua estrutura custará apenas o valor do domínio anual, que é de aproximadamente R$ 5,00/mês.</p>
+                </div>
+                <div class="p-6 bg-[#161b22] rounded-xl shadow-lg border border-gray-800">
+                    <div class="icon-box mx-auto">📈</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">ROI Imediato</h3>
+                    <p class="text-gray-400">O custo da automação se paga rapidamente com a economia de hospedagem e o tempo não gasto com publicação manual.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Entrega e Suporte -->
+    <section class="py-16 md:py-20 bg-[#0a0d13]">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-white mb-10">O Que Acontece Após a Compra?</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <div class="p-6 bg-[#161b22] rounded-xl shadow-lg border border-[#6c47ff]">
+                    <div class="icon-box mx-auto">📥</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">1. Acesso Imediato</h3>
+                    <p class="text-gray-400">Após o checkout, você recebe acesso instantâneo ao Blueprint (JSON) do fluxo e ao Manual de Implementação (PDF/Vídeo).</p>
+                </div>
+                <div class="p-6 bg-[#161b22] rounded-xl shadow-lg border border-[#6c47ff]">
+                    <div class="icon-box mx-auto">📖</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">2. Setup Simplificado</h3>
+                    <p class="text-gray-400">O Manual detalha cada passo: importar o JSON na sua plataforma de automação preferida (Make, Zapier, n8n ou similar), conectar ao GitHub e rodar o primeiro teste.</p>
+                </div>
+                <div class="p-6 bg-[#161b22] rounded-xl shadow-lg border border-[#6c47ff]">
+                    <div class="icon-box mx-auto">💬</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">3. Suporte Exclusivo</h3>
+                    <p class="text-gray-400">Suporte inicial via WhatsApp (30 dias) para ajudar com quaisquer dificuldades de instalação ou dúvidas sobre a configuração do fluxo.</p>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Pricing/Offer Section (Final CTA) -->
+    <section id="oferta" class="py-16 md:py-24 text-center bg-[#0d1117] border-t border-gray-800">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-white mb-4">Pare de Pagar por Horas de Trabalho Manual.</h2>
+            <p class="text-xl text-gray-400 mb-10 max-w-2xl mx-auto">
+                Adquira o acesso completo ao nosso setup e manual de implementação. Você recebe o código fonte, o tutorial passo a passo e suporte inicial.
+            </p>
+
+            <div class="inline-block p-8 bg-[#161b22] rounded-2xl shadow-2xl border-4 border-[#387cff] max-w-sm">
+                <p class="text-xl font-semibold text-gray-400">Acesso Total (Setup & Manual)</p>
+                <div class="my-4">
+                    <span class="text-3xl text-gray-400 line-through mr-2">R$ 1.997</span>
+                    <span class="text-6xl font-extrabold text-[#6c47ff]">R$ 997</span>
+                </div>
+                <p class="text-lg font-semibold text-white mb-6">Investimento Único para Escalabilidade Eterna.</p>
+                
+                <!-- CTA PRINCIPAL 2: Link de Checkout - Substitua pelo link da sua plataforma -->
+                <a href="[LINK_CHECKOUT_AQUI]" target="_blank" class="w-full block px-8 py-4 text-xl font-bold text-white rounded-lg cta-gradient">
+                    SIM, Quero a Automação por R$ 997
+                </a>
+            </div>
+
+            <p class="mt-8 text-sm text-gray-500">Garantia de 7 dias: Se o fluxo não te entregar a capacidade de automação prometida, devolvemos seu investimento.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-gray-800 bg-[#0a0d13]">
+        <div class="container mx-auto px-6 text-center text-gray-500 text-sm">
+            <p>&copy; 2025 Flow SEO Automação. Todos os direitos reservados.</p>
+            <div class="mt-2 space-x-4">
+                <a href="#" class="hover:text-[#387cff]">Termos de Serviço</a>
+                <span class="text-gray-600">|</span>
+                <a href="#" class="hover:text-[#387cff]">Política</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
